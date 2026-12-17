@@ -1,0 +1,24 @@
+[[main]]
+  name = "Projects"
+  pageRef = "projects"
+  weight = 10
+
+[[main]]
+  name = "Certificates"
+  pageRef = "certificates"
+  weight = 20
+
+[[main]]
+  name = "Career"
+  pageRef = "career"
+  weight = 30
+
+[[main]]
+  name = "Blog"
+  url = "https://blog.cubemaster.de/"
+  weight = 40
+
+[[footer]]
+  name = "Blog"
+  url = "https://blog.cubemaster.de/"
+  weight = 10

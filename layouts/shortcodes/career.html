@@ -1,0 +1,54 @@
+{{- /* Career timeline: reads data/career.yaml and renders alternating cards. */ -}}
+{{- $entries := hugo.Data.career -}}
+{{- with $entries -}}
+<div class="career-timeline">
+  {{- range $i, $e := . -}}
+    {{- $from := time.AsTime (printf "%s-01" $e.from) -}}
+    {{- $toLabel := "Today" -}}
+    {{- with $e.to -}}
+      {{- $toLabel = (time.AsTime (printf "%s-01" .)).Format "Jan 2006" -}}
+    {{- end -}}
+    <div class="career-item {{ if modBool $i 2 }}career-left{{ else }}career-right{{ end }}">
+      <div class="career-dot"></div>
+      <div class="career-card">
+        <div class="career-date">{{ $from.Format "Jan 2006" }} – {{ $toLabel }}</div>
+        <h3 class="career-title">{{ $e.title }}</h3>
+        <div class="career-company">
+          {{ $e.company }}{{ with $e.location }} · {{ . }}{{ end }}
+        </div>
+        {{- with $e.summary }}<p class="career-summary">{{ . | markdownify }}</p>{{ end -}}
+        {{- with $e.highlights }}
+          <ul class="career-highlights">
+            {{- range . }}<li>{{ . | markdownify }}</li>{{ end -}}
+          </ul>
+        {{- end -}}
+        {{- with $e.tags }}
+          <div class="career-tags">
+            {{- range . }}<span class="career-tag">{{ . }}</span>{{ end -}}
+          </div>
+        {{- end -}}
+      </div>
+    </div>
+  {{- end -}}
+</div>
+<script>
+  (function () {
+    var items = document.querySelectorAll(".career-item");
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("is-visible"); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { observer.observe(el); });
+  })();
+</script>
+{{- else -}}
+  {{- warnf "career shortcode: data/career.yaml is missing or empty" -}}
+{{- end -}}

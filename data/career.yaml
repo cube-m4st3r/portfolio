@@ -1,0 +1,41 @@
+- from: "2025-08"
+  to: ""
+  title: "Big Data Engineer"
+  company: "SVA System Vertrieb Alexander GmbH"
+  location: "Greven"
+  summary: "One or two sentences about the role."
+  highlights:
+    - "Splunk Automation"
+    - "Cribl Automation"
+    - "GitHub & GitLab CI/CD"
+  tags: ["Splunk", "Cribl", "Ansible", "CI/CD"]
+
+- from: "2025-05"
+  to: "2025-07"
+  title: "Service Desk First-Level Supporter"
+  company: "wu personal GmbH @Airbus"
+  location: "Bremen"
+  summary: "Customer Service"
+  highlights:
+    - "Ticketing"
+  tags: ["Service Desk", "First-Level Support"]
+
+- from: "2024-10"
+  to: "2025-02"
+  title: "DevOps Engineer"
+  company: "dbh Logistics IT AG"
+  location: "Bremen"
+  summary: "Software Deployment"
+  highlights:
+    - "CI/CD Pipelines"
+  tags: ["CI/CD", "GitHub/GitLab", "Automation"]
+
+- from: "2021-09"
+  to: "2024-09"
+  title: "Mechatronics Technician - Training"
+  company: "Carl Kuehne KG (GmbH & Co.)"
+  location: "Hagenow"
+  summary: "Wanted to do something more physical."
+  highlights:
+    - "Taught me thinking under pressure"
+  tags: ["Training", "Engineering", "Mechatronics"]

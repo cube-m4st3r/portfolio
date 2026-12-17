@@ -1,0 +1,163 @@
+/* ---------- Career timeline ---------- */
+
+.career-timeline {
+  position: relative;
+  margin: 2rem 0;
+  /* The theme keeps text narrow; the timeline gets more room */
+  width: min(60rem, calc(100vw - 4rem));
+}
+
+/* The line in the middle */
+.career-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: rgba(var(--color-primary-500), 0.5);
+  border-radius: 3px;
+}
+
+.career-item {
+  position: relative;
+  width: 50%;
+  padding: 0 2.5rem 2.5rem;
+  box-sizing: border-box;
+  opacity: 0;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.career-left {
+  left: 0;
+  transform: translateX(-30px);
+}
+
+.career-right {
+  left: 50%;
+  transform: translateX(30px);
+}
+
+.career-item.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* The dot on the line */
+.career-dot {
+  position: absolute;
+  top: 1.5rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgb(var(--color-primary-500));
+  border: 4px solid rgb(var(--color-neutral));
+  z-index: 1;
+}
+
+.dark .career-dot {
+  border-color: rgb(var(--color-neutral-800));
+}
+
+.career-left .career-dot {
+  right: -9px;
+}
+
+.career-right .career-dot {
+  left: -9px;
+}
+
+.career-card {
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(var(--color-neutral-300), 1);
+  background: rgba(var(--color-neutral-50), 1);
+  box-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.25);
+}
+
+.dark .career-card {
+  border-color: rgba(var(--color-neutral-700), 1);
+  background: rgba(var(--color-neutral-800), 1);
+}
+
+.career-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgb(var(--color-primary-600));
+}
+
+.dark .career-date {
+  color: rgb(var(--color-primary-400));
+}
+
+.career-title {
+  margin: 0.25rem 0 0 !important;
+}
+
+.career-company {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.career-summary {
+  margin: 0.75rem 0 0.5rem !important;
+}
+
+.career-highlights {
+  margin: 0.5rem 0 !important;
+}
+
+.career-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.career-tag {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(var(--color-primary-500), 0.15);
+  color: rgb(var(--color-primary-700));
+}
+
+.dark .career-tag {
+  color: rgb(var(--color-primary-300));
+}
+
+/* Phones: one column, line on the left */
+@media (max-width: 768px) {
+  .career-timeline {
+    width: 100%;
+  }
+
+  .career-timeline::before {
+    left: 9px;
+  }
+
+  .career-item,
+  .career-left,
+  .career-right {
+    width: 100%;
+    left: 0;
+    padding: 0 0 2rem 2.5rem;
+    transform: translateY(20px);
+  }
+
+  .career-left .career-dot,
+  .career-right .career-dot {
+    left: 0;
+    right: auto;
+  }
+}
+
+/* Respect "reduce motion" settings */
+@media (prefers-reduced-motion: reduce) {
+  .career-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

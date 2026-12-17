@@ -1,0 +1,25 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "cube-m4st3r"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "January 2006"
+  description = "Data engineer, homelabber and automation nerd."
+
+[params.author]
+  name = "cube-m4st3r"
+  # Put a picture or avatar at assets/img/avatar.png and uncomment the next line
+  # image = "img/avatar.png"
+  headline = "Data Engineer · Homelabber · Automation nerd"
+  bio = "I build data pipelines and automation by day and break my homelab by night."
+  links = [
+    { github = "https://github.com/cube-m4st3r" },
+    { bluesky = "https://bsky.app/profile/cubem4st3r.bsky.social" },
+    { credly = "https://www.credly.com/users/benjamin-finck" },
+    { rss = "https://blog.cubemaster.de/index.xml" },
+  ]
