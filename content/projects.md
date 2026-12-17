@@ -7,7 +7,6 @@ Things I'm currently building. Most of them are open source, so feel free to loo
 
 ## Sunday Bot
 
-<!-- TODO: one or two sentences about what the bot does -->
 A Discord bot I'm building. All it does is post a Marvelous Sunday (Umamusume) image on every sunday.
 
 {{< github repo="cube-m4st3r/marvelous-sunday-bot" >}}
