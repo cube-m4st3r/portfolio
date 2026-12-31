@@ -5,6 +5,16 @@ description: "Certifications I've earned."
 
 {{< timeline >}}
 
+{{< timelineItem icon="check" header="Cribl Certified Admin Edge" badge="2026" subheader="Cribl" >}}
+Implement, manage and optimize Edge environments. Maximize its effectiveness and ensuring its long-term success.</p>
+{{< button href="certifications.cribl.io/4a6a9070-31eb-4a98-83e5-f07496f4311b#acc.HNc6ruyS" target="_blank" >}}Verify on Cribl{{< /button >}}
+{{< /timelineItem >}}
+
+{{< timelineItem icon="check" header="Cribl Certified Admin Stream" badge="2026" subheader="Cribl" >}}
+Efficient implementation, managing and deploying of Stream instances. Aditionally ensuring best chances of Success.</p>
+{{< button href="certifications.cribl.io/95281073-1a3d-449e-ac46-3f75b5ad5a76#acc.DQE9io3t" target="_blank" >}}Verify on Cribl{{< /button >}}
+{{< /timelineItem >}}
+
 {{< timelineItem icon="check" header="Cribl Certified User" badge="2026" subheader="Cribl" >}}
 Deployment options, general Stream, Edge and Search components, basic configurations, queries, Pipeline configuration and operation and best practices.</p>
 {{< button href="certifications.cribl.io/9494e69d-df16-4796-a227-aabafd622d4a#acc.iP6gdIQu" target="_blank" >}}Verify on Cribl{{< /button >}}
